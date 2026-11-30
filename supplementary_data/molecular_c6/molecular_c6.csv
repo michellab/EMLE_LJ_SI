@@ -1,0 +1,4 @@
+molecule,postg_c6_au,mbis_volume_scaled_c6_au,emle_screened_c6_au,reference_c6_au
+water,36.8,35.0,28.0,45.4
+methanol,190.9,179.1,129.9,222.0
+benzene,1473.8,1433.2,1172.2,1765.0
