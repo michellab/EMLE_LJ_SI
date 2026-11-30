@@ -19,8 +19,8 @@ from openff.units import unit as off_unit
 MOLECULES = {
     "propane": {"smiles": "CCC", "temperature": 231.0},
     "butane": {"smiles": "CCCC", "temperature": 273.0},
-    "hexane": {"smiles": "CCCCCC", "temperature": 261.0},
-    "isobutane": {"smiles": "CC(C)C", "temperature": 298.0},
+    "hexane": {"smiles": "CCCCCC", "temperature": 298.0},
+    "isobutane": {"smiles": "CC(C)C", "temperature": 261.0},
 }
 N_REPEATS = 3
 NMOL = 1000

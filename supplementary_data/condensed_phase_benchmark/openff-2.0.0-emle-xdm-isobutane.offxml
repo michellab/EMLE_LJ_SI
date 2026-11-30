@@ -319,7 +319,7 @@
     </ImproperTorsions>
     <vdW version="0.4" potential="Lennard-Jones-12-6" combining_rules="Lorentz-Berthelot" scale12="0.0" scale13="0.0" scale14="0.5" scale15="1.0" cutoff="9.0 * angstrom ** 1" switch_width="1.0 * angstrom ** 1" periodic_method="cutoff" nonperiodic_method="no-cutoff">
         <Atom smirks="[#1:1]" epsilon="0.0157 * kilocalorie ** 1 * mole ** -1" id="n1" rmin_half="0.6 * angstrom ** 1"></Atom>
-        <Atom smirks="[#1:1]-[#6X4]" epsilon="0.08053965866565704 * kilojoules_per_mole ** 1" id="n2" sigma="0.2704426646232605 * nanometer ** 1"></Atom>
+        <Atom smirks="[#1:1]-[#6X4]" epsilon="0.08053964376449585 * kilojoules_per_mole ** 1" id="n2" sigma="0.2704426646232605 * nanometer ** 1"></Atom>
         <Atom smirks="[#1:1]-[#6X4]-[#7,#8,#9,#16,#17,#35]" epsilon="0.01640924602775 * kilocalorie ** 1 * mole ** -1" id="n3" rmin_half="1.449786411317 * angstrom ** 1"></Atom>
         <Atom smirks="[#1:1]-[#6X4](-[#7,#8,#9,#16,#17,#35])-[#7,#8,#9,#16,#17,#35]" epsilon="0.0157 * kilocalorie ** 1 * mole ** -1" id="n4" rmin_half="1.287 * angstrom ** 1"></Atom>
         <Atom smirks="[#1:1]-[#6X4](-[#7,#8,#9,#16,#17,#35])(-[#7,#8,#9,#16,#17,#35])-[#7,#8,#9,#16,#17,#35]" epsilon="0.0157 * kilocalorie ** 1 * mole ** -1" id="n5" rmin_half="1.187 * angstrom ** 1"></Atom>
@@ -333,7 +333,7 @@
         <Atom smirks="[#1:1]-[#16]" epsilon="0.0157 * kilocalorie ** 1 * mole ** -1" id="n13" rmin_half="0.6 * angstrom ** 1"></Atom>
         <Atom smirks="[#6:1]" epsilon="0.0868793154488 * kilocalorie ** 1 * mole ** -1" id="n14" rmin_half="1.953447017081 * angstrom ** 1"></Atom>
         <Atom smirks="[#6X2:1]" epsilon="0.21 * kilocalorie ** 1 * mole ** -1" id="n15" rmin_half="1.908 * angstrom ** 1"></Atom>
-        <Atom smirks="[#6X4:1]" epsilon="0.6138173341751099 * kilojoules_per_mole ** 1" id="n16" sigma="0.3118249475955963 * nanometer ** 1"></Atom>
+        <Atom smirks="[#6X4:1]" epsilon="0.6138170957565308 * kilojoules_per_mole ** 1" id="n16" sigma="0.3118249773979187 * nanometer ** 1"></Atom>
         <Atom smirks="[#8:1]" epsilon="0.2102061007896 * kilocalorie ** 1 * mole ** -1" id="n17" rmin_half="1.706036917087 * angstrom ** 1"></Atom>
         <Atom smirks="[#8X2H0+0:1]" epsilon="0.1684651402602 * kilocalorie ** 1 * mole ** -1" id="n18" rmin_half="1.697783613804 * angstrom ** 1"></Atom>
         <Atom smirks="[#8X2H1+0:1]" epsilon="0.2094735324129 * kilocalorie ** 1 * mole ** -1" id="n19" rmin_half="1.682099169199 * angstrom ** 1"></Atom>
