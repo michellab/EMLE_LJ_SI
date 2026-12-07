@@ -149,7 +149,7 @@ def main():
     for sulfur in (False, True):
         geometry, donor, partner = select_donors(data, sulfur)
         rows = geometry["des_filtered_row"].to_numpy()
-        geometry["ccsdt_cbs_kcal_mol"] = data["cc_ccsd_t_all"][rows] / KCAL_TO_KJ
+        geometry["ccsdt_finite_basis_kcal_mol"] = data["cc_ccsd_t_all"][rows] / KCAL_TO_KJ
         energies = np.empty((len(rows), len(energy_columns)))
         for start in range(0, len(rows), BATCH_SIZE):
             batch = slice(start, start + BATCH_SIZE)
